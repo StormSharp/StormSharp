@@ -1,16 +1,27 @@
-## Hi there 👋
+# Hey all, I'm StormSharp 🔥
 
-<!--
-**StormSharp/StormSharp** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Freelance developer. Curious developer, occasional writer.
 
-Here are some ideas to get you started:
+> Hey there, I'm a researcher. Writes Java & Kotlin. ☕
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### A few things about me
+
+- ⚡ Into mechanical keyboards
+- 🎯 Interested in performance and debugging
+- 🗣️ Learning Indonesian
+- 🌱 Learning Lithuanian and Mandarin
+
+### Things I build with
+
+- C++, Rust & Linux, Rust & WebAssembly, Bash, Python, Go & Rust, Zig, TypeScript & React
+
+### Off-screen
+
+- Loves thrifting and swimming
+- Always up for a good book recommendation
+
+### Curious about
+
+- performance
+- debugging
+- Linux
